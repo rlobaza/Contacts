@@ -209,7 +209,11 @@ namespace people
 			}
 		}
 
-		void saveToJSON(std::string dir);
+		void saveToJSON(std::string dir)
+		{
+			
+		}
+
 		void loadFromJSON(std::string dir);
 	};
 }
